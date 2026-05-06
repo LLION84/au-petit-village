@@ -1,1 +1,63 @@
-/* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa&display=swap");
+
+@font-face {
+  font-family: "BubblebodyNeue";
+  src: url("/fonts/bubbleboddyneue-regular_trial.ttf") format("truetype");
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "BubblebodyNeue";
+  src: url("/fonts/BubbleboddyNeue-Bold_Trial.ttf") format("truetype");
+  font-weight: bold;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: "Comfortaa", cursive;
+  background-color: #f9d0a3;
+  color: #151217;
+  min-height: 100vh;
+}
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 100vh;
+}
+
+router-outlet ~ * {
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "BubblebodyNeue", cursive;
+  color: #da001e;
+}
+
+a {
+  color: #151217;
+  text-decoration: none;
+}
+
+button {
+  background-color: #fdd90b;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: "Comfortaa", cursive;
+  border-radius: 4px;
+}

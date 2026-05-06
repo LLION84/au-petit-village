@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Astérix",
+    "price": 19.99,
+    "description": "Le célèbre petit Gaulois, toujours prêt à se battre !"
+  },
+  {
+    "id": 2,
+    "name": "Obélix",
+    "price": 24.99,
+    "description": "Le livreur de menhirs le plus célèbre de Gaule !"
+  },
+  {
+    "id": 3,
+    "name": "Idéfix",
+    "price": 14.99,
+    "description": "Le fidèle petit chien d'Obélix."
+  },
+  {
+    "id": 4,
+    "name": "Panoramix",
+    "price": 22.99,
+    "description": "Le druide gardien de la potion magique."
+  }
+]

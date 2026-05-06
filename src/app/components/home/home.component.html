@@ -1,0 +1,37 @@
+<main>
+  <section class="presentation">
+    <h1>Au Petit Village</h1>
+    <p>
+      Découvrez nos figurines faites main, inspirées des aventures d'Astérix et
+      Obélix !
+    </p>
+  </section>
+
+  <section class="catalogue">
+    <div class="filters">
+      <input
+        type="text"
+        placeholder="Rechercher par nom..."
+        (input)="onSearchChange($event)"
+      />
+      <button (click)="onSortChange('asc')">Prix croissant</button>
+      <button (click)="onSortChange('desc')">Prix décroissant</button>
+    </div>
+
+    <div class="products-grid">
+      <div
+        *ngFor="
+          let product of products
+            | filterByName: searchName
+            | sortByPrice: sortOrder
+        "
+        class="product-card"
+      >
+        <img [src]="product.image" [alt]="product.name" />
+        <h2>{{ product.name }}</h2>
+        <p>{{ product.price }} €</p>
+        <a [routerLink]="['/product', product.id]">Voir le détail</a>
+      </div>
+    </div>
+  </section>
+</main>

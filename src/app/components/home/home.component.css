@@ -1,0 +1,80 @@
+:host {
+  display: block;
+  flex: 1;
+}
+
+.presentation {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.presentation p {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.filters input {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid #151217;
+  font-family: "Comfortaa", cursive;
+  font-size: 14px;
+  width: 100%;
+}
+
+.filters button {
+  width: 100%;
+  font-size: 14px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-card h2 {
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+.product-card p {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #151217;
+}
+
+.product-card a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #fdd90b;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.product-card a:hover {
+  background-color: #da001e;
+  color: white;
+}
