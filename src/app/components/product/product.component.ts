@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { ProductsService } from '../../services/products.service';
-
+import { RouterLink } from '@angular/router';
 interface Product {
   id: number;
   name: string;
@@ -14,7 +14,7 @@ interface Product {
 @Component({
   selector: 'app-product',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink],
   templateUrl: './product.component.html',
   styleUrl: './product.component.css',
 })
